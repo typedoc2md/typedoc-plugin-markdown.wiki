@@ -1,5 +1,3 @@
-# VuePress
-
 ## Usage
 
 ```shell
