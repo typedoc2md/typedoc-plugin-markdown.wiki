@@ -1,7 +1,7 @@
 ## Usage
 
 ```shell
-typedoc --theme markdown --platform docusaurus --out <path/to/docs/directory>  <path/to/src>
+typedoc --theme markdown --platform bitbucket --out <path/to/docs/directory>  <path/to/src>
 ```
 
 ### Output
