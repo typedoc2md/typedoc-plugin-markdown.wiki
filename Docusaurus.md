@@ -1,5 +1,3 @@
-# Docusaurus
-
 ## Setup
 
 The plugin should be run against a Docusaurus `docs` directory (installation instructions can be found at https://docusaurus.io/docs/en/installation).
