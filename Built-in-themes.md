@@ -125,3 +125,15 @@ module.exports = {
   },
 };
 ```
+
+# Gitbook
+
+## Usage
+
+```shell
+typedoc --theme gitbook [args]
+```
+
+## Output
+
+Adds SUMMARY.md file to generate a book's table of contents.
