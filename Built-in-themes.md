@@ -1,3 +1,5 @@
+The plugin also comes packaged with some additional built-in extended themes
+
 * [Docusaurus](#Docusaurus)
 * [VuePress](#VuePress)
 * [Gitbook](#GitBook)
