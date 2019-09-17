@@ -24,6 +24,3 @@ By default the theme will inherit the resources of the Markdown theme (https://g
 
 These can be overidden / replaced as required.
 
-## Example repo
-
-Example code can be found at https://github.com/tgreyuk/typedoc-plugin-markdown-playground
