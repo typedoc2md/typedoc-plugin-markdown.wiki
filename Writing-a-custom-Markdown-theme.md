@@ -6,8 +6,9 @@ The Markdown theme packaged with the plugin can also be extended with a custom M
 
 As per the theme docs create a `theme.js` file which TypeDoc will then attempt to load from a given location.
 
+*mytheme/custom-theme.js*
 ```js
-mytheme/custom-theme.js
+
 const MarkdownTheme = require('typedoc-plugin-markdown/dist/theme');
 
 class CustomMarkdownTheme extends MarkdownTheme.default {
@@ -23,7 +24,7 @@ exports.default = CustomMarkdownTheme;
 
 By default the theme will inherit the resources of the Markdown theme (https://github.com/tgreyuk/typedoc-plugin-markdown/tree/master/src/resources).
 
-These can be overidden / replaced as required.
+These can be replaced as required.
 
 ## Building the theme
 
@@ -35,7 +36,18 @@ node_modules/.bin/typedoc ./src --plugin typedoc-plugin-markdown --theme ./custo
 
 ### API
 
-```
-node docs.js
+```js
+const { Application } = require('typedoc');
+const path = require('path');
+
+const app = new Application({
+  module: 'CommonJS',
+  target: 'ES5',
+  readme: 'none',
+  theme: path.join(__dirname, 'mytheme', 'custom-theme'),
+  plugin: 'typedoc-plugin-markdown',
+});
+
+app.generateDocs(app.expandInputFiles(['./src']), 'docs');
 ```
 
