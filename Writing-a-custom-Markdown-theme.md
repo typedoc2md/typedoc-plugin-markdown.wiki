@@ -31,7 +31,7 @@ These can be replaced as required.
 ### CLI
 
 ```
-node_modules/.bin/typedoc ./src --theme ./mythemne/custom-theme --out docs
+node_modules/.bin/typedoc ./src --theme ./mytheme/custom-theme --out docs
 ```
 
 ### API
