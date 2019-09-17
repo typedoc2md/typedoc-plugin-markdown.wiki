@@ -51,3 +51,5 @@ const app = new Application({
 app.generateDocs(app.expandInputFiles(['./src']), 'docs');
 ```
 
+See https://typedoc.org/guides/installation/#node-module
+
