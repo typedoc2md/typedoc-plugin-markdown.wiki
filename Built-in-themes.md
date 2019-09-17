@@ -137,3 +137,20 @@ typedoc --theme gitbook [args]
 ## Output
 
 Adds SUMMARY.md file to generate a book's table of contents.
+
+# Bitbucket
+
+## Usage
+
+```shell
+typedoc ---theme bitbucket [args]
+```
+
+### Output
+
+Support Bitbucket specific anchor linking. 
+
+*Note this is applicable to Bitbucket Cloud. If using Bitbucket Server please use the `--namedAnchors` argument to fix anchor links.*
+
+
+
