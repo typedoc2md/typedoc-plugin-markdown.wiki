@@ -3,5 +3,5 @@ A plugin for [TypeDoc](https://github.com/TypeStrong/typedoc) that enables TypeS
 ## Themes
 
 * [Built-in themes](Built-in-themes)
-* [Custom theme](Custom-theme)
+* [Writing a custom theme](Custom-theme)
 
