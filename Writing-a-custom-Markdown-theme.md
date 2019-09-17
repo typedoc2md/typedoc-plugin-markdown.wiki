@@ -1,8 +1,8 @@
-## Writing a custom Markdown theme
+
 
 The Markdown theme packaged with the plugin can also be extended with a custom Markdown theme using the standard TypeDoc theming pattern as per https://typedoc.org/guides/themes/.
 
-### Create a theme.js class
+## Create a theme.js class
 
 As per the theme docs create a `theme.js` file which TypeDoc will then attempt to load from a given location.
 
@@ -18,7 +18,7 @@ class CustomMarkdownTheme extends MarkdownTheme.default {
 exports.default = CustomMarkdownTheme;
 ```
 
-### Theme resources
+## Theme resources
 
 By default the theme will inherit the resources of the Markdown theme (https://github.com/tgreyuk/typedoc-plugin-markdown/tree/master/src/resources).
 
