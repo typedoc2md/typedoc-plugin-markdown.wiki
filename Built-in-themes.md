@@ -1,25 +1,25 @@
 * [Docusaurus](#Docusaurus)
-* [Gitbook](1.2-GitBook)
-* [VuePress](1.3-VuePress)
-* [Bitbucket](1.4-BitBucket)
+* [VuePress](#VuePress)
+* [Gitbook](#GitBook)
+* [Bitbucket](#BitBucket)
 
-# Docusaurus
+## Docusaurus
 
-## Setup
+### Setup
 
 The plugin should be run against a Docusaurus `docs` directory (installation instructions can be found at https://docusaurus.io/docs/en/installation).
 
-## Usage
+### Usage
 
 ```shell
 typedoc --theme docusaurus ./src --out root-directory/docs
 ```
 
-## Output
+### Output
 
 Given the output path `root-directory/docs`, the resulting structure will look like:
 
-### Directory
+#### Directory
 
 ```
 root-directory
@@ -35,7 +35,7 @@ root-directory
 
 ```
 
-### Sidebars
+#### Sidebars
 
 The plugin will append relevant JSON to `website/sidebars.json` so docs become available in the sidebar.
 
@@ -58,7 +58,7 @@ The plugin will append relevant JSON to `website/sidebars.json` so docs become a
 }
 ```
 
-### Header fields 
+#### Header fields 
 
 Each page will be prepended with appropriate markdown header fields as per https://docusaurus.io/docs/en/doc-markdown#documents.
 
@@ -70,7 +70,7 @@ sidebar_label: Animal
 ---
 ```
 
-### Adding links in siteconfig
+#### Adding links in siteconfig
 
 Manually add the index page to headerLinks to access the api from header.
 
@@ -80,15 +80,15 @@ headerLinks: [
 ],
 ```
 
-# Vuepress
+## Vuepress
 
-## Usage
+### Usage
 
 ```shell
 typedoc --theme vuepress [args]
 ```
 
-## Output
+### Output
 
 - Adds metadata to rendered Markdown.
 - If the out directory is recognised as a VuePress `/docs` directory, the plugin will create
@@ -96,7 +96,7 @@ typedoc --theme vuepress [args]
   - `.vuepress/api-sidebar-relative.json` to be used with [multiple sidebars](https://vuepress.vuejs.org/default-theme-config/#multiple-sidebars). 
   - `.vuepress/config.json`
 
-## Examples
+### Examples
 
 ```js
 const apiSideBar = require('./api-sidebar.json');
@@ -131,27 +131,27 @@ module.exports = {
 };
 ```
 
-# Gitbook
+## Gitbook
 
-## Usage
+### Usage
 
 ```shell
 typedoc --theme gitbook [args]
 ```
 
-## Output
+### Output
 
 Adds SUMMARY.md file to generate a book's table of contents.
 
-# Bitbucket
+## Bitbucket
 
-## Usage
+### Usage
 
 ```shell
 typedoc ---theme bitbucket [args]
 ```
 
-### Output
+#### Output
 
 Support Bitbucket specific anchor linking. 
 
