@@ -24,7 +24,7 @@ exports.default = CustomMarkdownTheme;
 
 By default the theme will inherit the resources of the Markdown theme (https://github.com/tgreyuk/typedoc-plugin-markdown/tree/master/src/resources).
 
-These can be replaced as required.
+These can be replaced and updated as required.
 
 ## Building the theme
 
