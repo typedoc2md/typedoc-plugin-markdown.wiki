@@ -1,6 +1,6 @@
-A plugin for [TypeDoc](https://github.com/TypeStrong/typedoc) that enables TypeScript API documentation to be generated in Markdown.
+The plugin also comes packaged with some additional built-in themes and can be extended with a custom theme.
 
-## Themes
+
 
 * [Built-in themes](Built-in-themes)
 * [Writing a custom theme](Writing-a-custom-Markdown-theme)
